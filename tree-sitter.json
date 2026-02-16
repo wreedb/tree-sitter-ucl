@@ -1,0 +1,45 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "ucl",
+      "camelcase": "Ucl",
+      "title": "Ucl",
+      "scope": "source.ucl",
+      "file-types": [
+        "ucl"
+      ],
+      "injection-regex": "^ucl$",
+      "class-name": "TreeSitterUcl",
+      "highlights": "queries/highlights.scm",
+      "indents": "queries/indents.scm",
+      "textobject": "queries/textobjects.scm"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "LGPL-3.0-or-later",
+    "description": "Tree-sitter grammar for libucl configuration syntax",
+    "authors": [
+      {
+        "name": "Will Reed",
+        "email": "wreed@disroot.org",
+        "url": "https://wreedb.github.io"
+      }
+    ],
+    "links": {
+      "repository": "https://codeberg.org/wreedb/tree-sitter-ucl",
+      "funding": ""
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "java": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": true
+  }
+}

@@ -1,0 +1,11 @@
+name: Will
+happy: no
+age: 27y
+
+name = Joe
+happy = yes
+age = 69Y
+
+name Jeff
+happy false
+age null

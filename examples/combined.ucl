@@ -1,0 +1,11 @@
+node {
+    list [
+        foo
+        27y
+        100Mb
+    ]
+
+    bar = {
+        jeff = "joe";
+    }
+}

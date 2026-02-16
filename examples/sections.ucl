@@ -1,0 +1,7 @@
+foo: {
+    jeff = "joe";
+}
+
+foo {
+    bar = bazz
+}

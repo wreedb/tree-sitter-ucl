@@ -1,0 +1,22 @@
+
+block: {
+    name: Will
+    age: 27y
+    happy: no
+}
+
+name = "Will"
+
+bar "buzz" {
+    list = [ 1; 2; 3; ]
+}
+
+/*
+foo: bar
+*/
+
+key: <<FOO
+    name jeff
+FOO
+
+.import(foo=yes, name=jeff) "";
